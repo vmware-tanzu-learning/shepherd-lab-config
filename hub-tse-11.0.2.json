@@ -1,0 +1,13 @@
+[
+  {
+    "name": "hub",
+    "slug": "hub",
+    "version": "11.0.2",
+    "ops_files": ["hub-ops-tse.yml"],
+    "certs": "true",
+    "cert_domains": ["hub.${ENV_NAME}.cf-app.com"],
+    "terraform": "true",
+    "nat_vm_tags": ["system", "postgres", "kafka", "clickhouse-metrics", "prometheus", "registry"],
+    "post_deploy_scripts": ["config.sh"]
+  }
+]
